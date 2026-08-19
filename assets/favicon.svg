@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">oneocr</title>
+  <desc id="desc">A page bearing the numeral one, with a detected text box beside it.</desc>
+  <path fill="#22313F" d="M48 24h128l42 42v168H48zm20 20v170h130V82h-34a8 8 0 0 1-8-8V44zm108 14v4h20z"/>
+  <path fill="#F7FAFC" d="M68 44v170h130V82h-34a8 8 0 0 1-8-8V44zm108 14v4h20z"/>
+  <path fill="#22313F" d="M84 86l28-24h18v114h-22V92l-18 15z"/>
+  <path fill="#2BA7B8" d="M128 106h50a8 8 0 0 1 8 8v38a8 8 0 0 1-8 8h-50a8 8 0 0 1-8-8v-38a8 8 0 0 1 8-8zm12 18v18h26v-18z"/>
+</svg>
